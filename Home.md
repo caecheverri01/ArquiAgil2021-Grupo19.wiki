@@ -1,5 +1,6 @@
 **Proyecto Clínica ABC**
-## Integrantes 
+<br><br>
+**Integrantes**
 |Nombre                        |Correo                     | 
 |------------------------------|---------------------------| 
 |Carlos Andrés Echeverri       |ca.echeverrid@uniandes.edu.co|
