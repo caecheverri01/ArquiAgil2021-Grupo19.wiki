@@ -1,6 +1,4 @@
 **Proyecto Clínica ABC**
-
-#### Proyecto Clínica ABC
 #### Integrantes 
 |Nombre                        |Correo                     | 
 |------------------------------|---------------------------| 
