@@ -1,9 +1,9 @@
 **Listado de historias de usuario seleccionadas**
 <br/>
-|Código	|Nombre	|Descripción	|Responsable|
+|Código	|Nombre	|Descripción	|HU|
 |------------------------------|---------------------------|---------------------------|---------------------------|   
-|||	||
-| | |  | |
+|||	|Confidencialidad  |
+| | |  | Integridad|
 
 **Listado de historias de usuario**
 <br/>
