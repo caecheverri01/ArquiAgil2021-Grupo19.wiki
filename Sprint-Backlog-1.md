@@ -5,7 +5,7 @@
 |**HU004**|Ingreso Paciente Nuevo|	**Como** Subdirectora de Servicios de Salud **cuando** se registre el ingreso de un paciente nuevo **dado que** el sistema opera normalmente **quiero** que el sistema no colapse por la cantidad de ingresos que se necesitan, cuando llegan muchos pacientes a consulta **para** dar inicio a los servicios de atención de una forma exitosa y si demoras. **Esto debe suceder** en máximo 2 segundos.|@mgaitans|
 |**HU012** | Reservación cita exámenes  | **Como** personal de servicios de salud **cuando** registro una asignación de un cita para exámenes clínicos **dado** que el sistema opera normalmente **quiero** que cualquier falla sea identificada y solucionada **para** reservar la cita de un paciente de forma exitosa. **Esto debe suceder** en menos de un minuto | @caecheverri01|
 
-**Listado de historias de usuario**
+**Listado de historias del Backlog**
 
 |Código	|Nombre	|Descripción	|Responsable|
 |------------------------------|---------------------------|---------------------------|---------------------------| 
