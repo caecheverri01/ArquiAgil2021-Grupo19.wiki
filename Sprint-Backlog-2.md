@@ -1,11 +1,11 @@
-**Listado de historias de usuario seleccionadas**
+**Historias de Backlog del sprint 2, seleccionadas**
 <br/>
-|Código	|Nombre	|Descripción	|HU|
+|Código	|Nombre	|Descripción	|Relación |
 |------------------------------|---------------------------|---------------------------|---------------------------|   
 |||	|Confidencialidad  |
 | | |  | Integridad|
 
-**Listado de historias de usuario**
+**Listado de historias del Backlog** 
 <br/>
 |Código	|Nombre	|Descripción	|Responsable|
 |------------------------------|---------------------------|---------------------------|---------------------------|   
