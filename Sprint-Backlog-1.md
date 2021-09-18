@@ -1,4 +1,4 @@
-**Listado de historias de usuario seleccionadas**
+**Historias de Backlog del sprint 1, seleccionadas**
 <br/>
 |Código	|Nombre	|Descripción	|Responsable|
 |------------------------------|---------------------------|---------------------------|---------------------------|   
